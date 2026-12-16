@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { Link, ThemeImage, useHead, useProducts, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Link, ThemeImage, useHead, useProducts, useStorefront } from '@shopevy/storefront-core/theme'
 import { BadgeCheck, Gem, RotateCcw, ShieldCheck, Truck } from 'lucide-react'
 import { clsx } from 'clsx'
 import { useCatalog } from '../components/catalog'

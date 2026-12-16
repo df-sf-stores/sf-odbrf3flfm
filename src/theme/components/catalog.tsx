@@ -1,4 +1,4 @@
-import { useStorefront } from '@dripfunnel/storefront-core/theme'
+import { useStorefront } from '@shopevy/storefront-core/theme'
 
 /*
  * The store's ways in (categories, occasions, edits), shared by the header's mega menu, the drawer and the home page.

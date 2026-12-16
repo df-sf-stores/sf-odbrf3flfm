@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState, type ReactNode } from 'react'
-import { useLocation } from '@dripfunnel/storefront-core/theme'
+import { useLocation } from '@shopevy/storefront-core/theme'
 import { layout as styles } from '../styles/layout'
 
 /**

@@ -1,6 +1,6 @@
 'use client'
 
-import { SearchField, navigate, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { SearchField, navigate, useStorefront } from '@shopevy/storefront-core/theme'
 import { clsx } from 'clsx'
 import { layout } from '../styles/layout'
 import { shop } from '../styles/shop'

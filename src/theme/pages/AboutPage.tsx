@@ -1,4 +1,4 @@
-import { Link, ThemeImage, useHead, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { Link, ThemeImage, useHead, useStorefront } from '@shopevy/storefront-core/theme'
 import { BadgeCheck, Gem, HandHeart } from 'lucide-react'
 import { clsx } from 'clsx'
 import { Layout } from '../components/Layout'

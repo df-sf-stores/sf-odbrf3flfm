@@ -1,7 +1,7 @@
 'use client'
 
 import { clsx } from 'clsx'
-import { useStorefront, useWishlist } from '@dripfunnel/storefront-core/theme'
+import { useStorefront, useWishlist } from '@shopevy/storefront-core/theme'
 import { shop as styles } from '../styles/shop'
 
 const heart = 'M12 20.2l-1.3-1.2C6 14.8 3 12.1 3 8.8 3 6.1 5.1 4 7.8 4c1.5 0 3 .7 4.2 1.9C13.2 4.7 14.7 4 16.2 4 18.9 4 21 6.1 21 8.8c0 3.3-3 6-7.7 10.2z'

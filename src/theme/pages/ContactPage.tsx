@@ -1,4 +1,4 @@
-import { useHead, useStorefront } from '@dripfunnel/storefront-core/theme'
+import { useHead, useStorefront } from '@shopevy/storefront-core/theme'
 import { Mail, MapPin, Phone } from 'lucide-react'
 import { Layout } from '../components/Layout'
 import { Ornament } from '../components/Ornament'

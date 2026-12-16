@@ -2,7 +2,7 @@
 
 import { clsx } from 'clsx'
 import { useEffect, useRef, useState } from 'react'
-import { Link, ThemeImage } from '@dripfunnel/storefront-core/theme'
+import { Link, ThemeImage } from '@shopevy/storefront-core/theme'
 import { hero as styles } from '../styles/hero'
 
 export type HeroSlide = {

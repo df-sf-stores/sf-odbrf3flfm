@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { ConsentBanner, ConsentSettingsButton, Link, PoweredBy, PreviewBanner, StoreLogo, ThemeImage, useCart, useMenu, useStorefront, useWishlist } from '@dripfunnel/storefront-core/theme'
+import { ConsentBanner, ConsentSettingsButton, Link, PoweredBy, PreviewBanner, StoreLogo, ThemeImage, useCart, useMenu, useStorefront, useWishlist } from '@shopevy/storefront-core/theme'
 import { clsx } from 'clsx'
 import { useCatalog } from './catalog'
 import { Drawer } from './interactive/Drawer'
